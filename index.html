@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয় | BAKTARUNNESA GIRLS HIGH SCHOOL</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়, নুর সোনাপুর, কবিরহাট, নোয়াখালী। ১৯৮৫ সালে প্রতিষ্ঠিত। EIIN: 107577। জ্ঞানে আলো, কর্মে দক্ষ।">
+<meta name="keywords" content="বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়, Baktarunnesa Girls High School, Kabirhat, Noakhali, EIIN 107577">
+<meta name="author" content="Salman Farshi">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0F4C81">
+
+<!-- Open Graph Meta Tags -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়">
+<meta property="og:description" content="জ্ঞানে আলো, কর্মে দক্ষ — ১৯৮৫ সাল থেকে নারীশিক্ষার পথিকৃৎ প্রতিষ্ঠান।">
+<meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRXfIUQdCNymuOkjZXhdSFZ0-JyyaBMcb0YHwvd2YIJjY_tLCRWG7CbVXq1xP96eW9hVTIAt9zQkcDNtPXicPDbm4G0PlDAThwEZ31el64UyQ9r0GPI23n-nIep0CHBuUnIocajRC0rOVy_4BVaj0vPQOLwKlmXaTo0p-SW8RlxeyEan5mTEoN9-QoqtMI/w200-h200/bnglogo.webp">
+<meta property="og:locale" content="bn_BD">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="icon" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRXfIUQdCNymuOkjZXhdSFZ0-JyyaBMcb0YHwvd2YIJjY_tLCRWG7CbVXq1xP96eW9hVTIAt9zQkcDNtPXicPDbm4G0PlDAThwEZ31el64UyQ9r0GPI23n-nIep0CHBuUnIocajRC0rOVy_4BVaj0vPQOLwKlmXaTo0p-SW8RlxeyEan5mTEoN9-QoqtMI/w200-h200/bnglogo.webp" type="image/webp">
+
+<style>
+:root{
+  --primary:#0F4C81;
+  --secondary:#1E88E5;
+  --accent:#FFC107;
+  --bg:#F8FAFC;
+  --text:#1A1A1A;
+  --card:#FFFFFF;
+  --shadow:0 10px 30px rgba(15,76,129,.10);
+  --shadow-hover:0 18px 45px rgba(15,76,129,.20);
+  --radius:20px;
+  --radius-lg:24px;
+}
+[data-theme="dark"]{
+  --primary:#4DA3FF;
+  --secondary:#1E88E5;
+  --accent:#FFC107;
+  --bg:#0D1117;
+  --text:#E6EDF3;
+  --card:#161B22;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+  --shadow-hover:0 18px 45px rgba(0,0,0,.6);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Hind Siliguri','Noto Sans Bengali','Kalpurush',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+  transition:background .4s,color .4s;
+}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:92%;max-width:1180px;margin:0 auto}
+section{padding:70px 0}
+.section-title{
+  text-align:center;font-size:1.9rem;font-weight:700;color:var(--primary);
+  margin-bottom:12px;position:relative
+}
+.section-title::after{
+  content:'';display:block;width:70px;height:4px;background:var(--accent);
+  margin:14px auto 0;border-radius:4px
+}
+.section-sub{text-align:center;opacity:.75;margin-bottom:45px;max-width:640px;margin-left:auto;margin-right:auto}
+
+/* Loader */
+#loader{
+  position:fixed;inset:0;background:var(--primary);z-index:9999;
+  display:flex;align-items:center;justify-content:center;flex-direction:column;
+  transition:opacity .6s,visibility .6s
+}
+#loader.hide{opacity:0;visibility:hidden}
+.spinner{
+  width:60px;height:60px;border:5px solid rgba(255,255,255,.3);
+  border-top-color:var(--accent);border-radius:50%;animation:spin 1s linear infinite
+}
+#loader p{color:#fff;margin-top:18px;font-weight:600;letter-spacing:.5px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Header / Glassmorphism */
+header{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(255,255,255,.65);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.25);
+  box-shadow:0 4px 20px rgba(0,0,0,.06);
+  transition:background .4s
+}
+[data-theme="dark"] header{background:rgba(22,27,34,.7)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:46px;height:46px;border-radius:50%;border:2px solid var(--accent)}
+.brand h1{font-size:1.05rem;color:var(--primary);line-height:1.3}
+.brand span{font-size:.72rem;opacity:.7;display:block;font-weight:400}
+.nav-links{display:flex;align-items:center;gap:22px}
+.nav-links a{font-weight:500;font-size:.95rem;transition:color .3s;position:relative}
+.nav-links a:hover{color:var(--secondary)}
+.nav-links a::after{content:'';position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--secondary);transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.theme-btn{
+  background:var(--primary);color:#fff;border:none;width:40px;height:40px;
+  border-radius:50%;cursor:pointer;font-size:1.1rem;display:grid;place-items:center;
+  transition:transform .3s,background .3s
+}
+.theme-btn:hover{transform:rotate(20deg) scale(1.1)}
+.menu-toggle{display:none;background:none;border:none;font-size:1.6rem;color:var(--primary);cursor:pointer}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,rgba(15,76,129,.93),rgba(30,136,229,.88)),
+  url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSfz8cj6qPLrcAfGeTp1zvD9mzgd7Qgi6CqaxVpYv7AB7vVLBgaWI8lCsYHSUeS9rFtiIp50pxsvR4TjWCsy6UyuFFkerNF5EXZp6kL99Esg7dkNhEj0KPxCHymEjwqbRkmJvy_hOGedsyL33ERqpelHGWtn75HHfkWWkjPtQQZrORWRWshrSSrv3AaYnh/w640-h358/989.webp') center/cover fixed;
+  color:#fff;text-align:center;padding:90px 0;position:relative
+}
+.hero img.logo{
+  width:120px;height:120px;border-radius:50%;border:4px solid var(--accent);
+  margin:0 auto 22px;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.3);
+  animation:floatY 3s ease-in-out infinite
+}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.hero h2{font-size:2.1rem;font-weight:700;margin-bottom:6px;text-shadow:0 2px 10px rgba(0,0,0,.3)}
+.hero h3{font-size:1.05rem;font-weight:500;opacity:.9;letter-spacing:1px;margin-bottom:14px}
+.hero .slogan{
+  display:inline-block;background:var(--accent);color:#1A1A1A;font-weight:600;
+  padding:8px 22px;border-radius:30px;margin-bottom:22px;font-size:1rem
+}
+.hero-meta{display:flex;gap:30px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.hero-meta div{font-size:.95rem}
+.hero-meta strong{display:block;font-size:1.4rem;color:var(--accent)}
+.cta-btn{
+  display:inline-block;background:var(--accent);color:#1A1A1A;font-weight:700;
+  padding:14px 38px;border-radius:50px;font-size:1rem;
+  box-shadow:0 8px 25px rgba(255,193,7,.4);transition:transform .3s,box-shadow .3s
+}
+.cta-btn:hover{transform:translateY(-4px);box-shadow:0 14px 35px rgba(255,193,7,.55)}
+
+/* Cards grid */
+.grid{display:grid;gap:24px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);padding:28px;
+  box-shadow:var(--shadow);transition:transform .35s,box-shadow .35s;
+  border:1px solid rgba(15,76,129,.06)
+}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover)}
+.card .icon{
+  width:60px;height:60px;border-radius:16px;display:grid;place-items:center;
+  font-size:1.6rem;background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:#fff;margin-bottom:16px
+}
+.card h4{color:var(--primary);font-size:1.1rem;margin-bottom:8px}
+.card p{font-size:.95rem;opacity:.85}
+
+/* Overview */
+.overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.overview-text p{margin-bottom:14px;text-align:justify}
+.mv-card{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin-bottom:20px;border-left:5px solid var(--accent)}
+.mv-card h4{color:var(--primary);margin-bottom:8px;display:flex;align-items:center;gap:10px}
+
+/* Info pills */
+.info-card{text-align:center}
+.info-card .label{font-size:.85rem;opacity:.7;margin-bottom:4px}
+.info-card .value{font-size:1.25rem;font-weight:700;color:var(--secondary)}
+
+/* Admin */
+.admin-card{text-align:center;position:relative;overflow:hidden}
+.admin-card .avatar{
+  width:90px;height:90px;border-radius:50%;margin:0 auto 16px;
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  display:grid;place-items:center;color:#fff;font-size:2.2rem
+}
+.admin-card h4{color:var(--primary);font-size:1.15rem}
+.admin-card .role{color:var(--accent);font-weight:600;margin-bottom:14px;font-size:.95rem}
+.contact-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.btn-sm{
+  padding:9px 18px;border-radius:30px;font-size:.85rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:6px;transition:transform .3s,opacity .3s
+}
+.btn-sm:hover{transform:translateY(-3px);opacity:.92}
+.btn-call{background:var(--secondary);color:#fff}
+.btn-wa{background:#25D366;color:#fff}
+
+/* Stats */
+.stats{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff}
+.stats .section-title{color:#fff}
+.stats .section-title::after{background:var(--accent)}
+.stat-box{text-align:center;background:rgba(255,255,255,.12);border-radius:var(--radius);padding:34px 18px;backdrop-filter:blur(6px)}
+.stat-box .num{font-size:2.6rem;font-weight:700;color:var(--accent)}
+.stat-box .lbl{font-size:1rem;margin-top:6px}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.gallery figure{
+  border-radius:var(--radius);overflow:hidden;cursor:pointer;box-shadow:var(--shadow);
+  position:relative;height:280px
+}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.12)}
+.gallery figure::after{
+  content:'🔍';position:absolute;inset:0;background:rgba(15,76,129,.45);
+  display:grid;place-items:center;font-size:2rem;opacity:0;transition:opacity .4s
+}
+.gallery figure:hover::after{opacity:1}
+
+/* Lightbox */
+#lightbox{
+  position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:5000;
+  display:none;align-items:center;justify-content:center;padding:20px
+}
+#lightbox.open{display:flex;animation:fade .3s}
+#lightbox img{max-width:92%;max-height:88%;border-radius:12px;box-shadow:0 0 40px rgba(0,0,0,.6)}
+#lightbox .close{position:absolute;top:24px;right:30px;color:#fff;font-size:2.4rem;cursor:pointer}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* Contact */
+.contact-card{display:flex;gap:16px;align-items:flex-start}
+.contact-card .icon{flex-shrink:0;width:50px;height:50px;font-size:1.3rem}
+.contact-card .label{font-size:.82rem;opacity:.65}
+.contact-card .value{font-weight:600;color:var(--text);word-break:break-word}
+
+/* Map */
+.map-wrap{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);margin-bottom:24px}
+.map-wrap iframe{width:100%;height:420px;border:0;display:block}
+.center-btn{text-align:center}
+
+/* Social */
+.social{text-align:center}
+.social-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.social-btn{
+  padding:14px 30px;border-radius:50px;color:#fff;font-weight:600;
+  display:inline-flex;align-items:center;gap:10px;transition:transform .3s,box-shadow .3s
+}
+.social-btn:hover{transform:translateY(-4px)}
+.fb{background:#1877F2;box-shadow:0 8px 22px rgba(24,119,242,.4)}
+
+/* Emergency */
+.emergency{
+  background:linear-gradient(135deg,#FFF3CD,#FFE69C);
+  border:2px dashed #E0A800;border-radius:var(--radius-lg);
+  padding:34px;text-align:center;color:#7A5B00
+}
+[data-theme="dark"] .emergency{background:linear-gradient(135deg,#3a2f00,#4a3d00);color:#FFD970;border-color:#FFC107}
+.emergency .ico{font-size:2.6rem;margin-bottom:10px}
+.emergency h4{font-size:1.3rem;margin-bottom:10px;color:inherit}
+
+/* Footer */
+footer{background:#0A2540;color:#cdd9e5;padding:55px 0 25px;text-align:center}
+[data-theme="dark"] footer{background:#05080d}
+footer img{width:80px;height:80px;border-radius:50%;border:3px solid var(--accent);margin:0 auto 16px;background:#fff}
+footer h3{color:#fff;font-size:1.3rem;margin-bottom:4px}
+footer .eiin{color:var(--accent);font-weight:600;margin-bottom:18px}
+footer .divider{height:1px;background:rgba(255,255,255,.15);margin:22px 0}
+footer a{color:var(--accent)}
+footer .credit{font-size:.9rem;margin-top:8px}
+footer .updated{font-size:.82rem;opacity:.6;margin-top:10px}
+
+/* Back to top */
+#topBtn{
+  position:fixed;bottom:26px;right:26px;width:50px;height:50px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.4rem;cursor:pointer;
+  display:grid;place-items:center;opacity:0;visibility:hidden;transition:.4s;
+  box-shadow:0 8px 20px rgba(15,76,129,.4);z-index:900
+}
+#topBtn.show{opacity:1;visibility:visible}
+#topBtn:hover{background:var(--secondary);transform:translateY(-4px)}
+
+/* Scroll reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.reveal.active{opacity:1;transform:translateY(0)}
+
+/* Responsive */
+@media(max-width:992px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .overview-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .nav-links{
+    position:fixed;top:70px;right:-100%;flex-direction:column;background:var(--card);
+    width:230px;padding:24px;border-radius:0 0 0 var(--radius);box-shadow:var(--shadow);
+    gap:18px;transition:right .4s;height:auto
+  }
+  .nav-links.open{right:0}
+  .menu-toggle{display:block}
+  .hero h2{font-size:1.6rem}
+  .grid-4,.grid-3,.grid-2{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  section{padding:50px 0}
+}
+
+/* Print friendly */
+@media print{
+  header,#topBtn,#loader,.cta-btn,.theme-btn,.menu-toggle,#lightbox,.map-wrap iframe{display:none!important}
+  body{background:#fff;color:#000}
+  .card,.mv-card{box-shadow:none;border:1px solid #ccc}
+  section{padding:20px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader" role="status" aria-label="লোড হচ্ছে">
+  <div class="spinner"></div>
+  <p>বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়</p>
+</div>
+
+<!-- Header -->
+<header>
+  <div class="container nav">
+    <a href="#hero" class="brand" aria-label="হোম">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRXfIUQdCNymuOkjZXhdSFZ0-JyyaBMcb0YHwvd2YIJjY_tLCRWG7CbVXq1xP96eW9hVTIAt9zQkcDNtPXicPDbm4G0PlDAThwEZ31el64UyQ9r0GPI23n-nIep0CHBuUnIocajRC0rOVy_4BVaj0vPQOLwKlmXaTo0p-SW8RlxeyEan5mTEoN9-QoqtMI/w200-h200/bnglogo.webp" alt="বিদ্যালয়ের লোগো" loading="lazy">
+      <div>
+        <h1>বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়</h1>
+        <span>BAKTARUNNESA GIRLS HIGH SCHOOL</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="প্রধান মেনু">
+      <a href="#overview">পরিচিতি</a>
+      <a href="#info">তথ্য</a>
+      <a href="#admin">প্রশাসন</a>
+      <a href="#gallery">গ্যালারি</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:10px">
+      <button class="theme-btn" id="themeBtn" aria-label="ডার্ক মোড টগল">🌙</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="মেনু">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="hero" style="padding-top:70px">
+  <div class="container">
+    <img class="logo" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRXfIUQdCNymuOkjZXhdSFZ0-JyyaBMcb0YHwvd2YIJjY_tLCRWG7CbVXq1xP96eW9hVTIAt9zQkcDNtPXicPDbm4G0PlDAThwEZ31el64UyQ9r0GPI23n-nIep0CHBuUnIocajRC0rOVy_4BVaj0vPQOLwKlmXaTo0p-SW8RlxeyEan5mTEoN9-QoqtMI/w200-h200/bnglogo.webp" alt="বিদ্যালয়ের লোগো" loading="lazy">
+    <h2>বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়</h2>
+    <h3>BAKTARUNNESA GIRLS HIGH SCHOOL</h3>
+    <span class="slogan">জ্ঞানে আলো, কর্মে দক্ষ</span>
+    <div class="hero-meta">
+      <div><strong>107577</strong>EIIN নম্বর</div>
+      <div><strong>১৯৮৫</strong>প্রতিষ্ঠাকাল</div>
+      <div><strong>Comilla</strong>শিক্ষা বোর্ড</div>
+    </div>
+    <a href="#contact" class="cta-btn">যোগাযোগ করুন</a>
+  </div>
+</section>
+
+<!-- Overview -->
+<section id="overview">
+  <div class="container reveal">
+    <h2 class="section-title">বিদ্যালয় পরিচিতি</h2>
+    <p class="section-sub">নারীশিক্ষার অন্যতম পথিকৃৎ প্রতিষ্ঠান</p>
+    <div class="overview-grid">
+      <div class="overview-text">
+        <p>বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয় নোয়াখালী জেলার কবিরহাট উপজেলার নুর সোনাপুরে গ্রামে অবস্থিত। ১৯৮৫ সালে প্রতিষ্ঠিত এই বিদ্যালয়টি এ অঞ্চলের নারীশিক্ষার অন্যতম পথিকৃৎ প্রতিষ্ঠান। বিজ্ঞান, ব্যবসায় শিক্ষা ও মানবিক—এই তিন শাখায় মাধ্যমিক স্তরের শিক্ষাদান করা হয়। আধুনিক বিশ্বের চ্যালেঞ্জ মোকাবিলায় বিদ্যালয়টি আইসিটি ও ইংরেজি ভাষা শিক্ষায় বিশেষ গুরুত্ব দেয়।</p>
+        <p>নিয়মিত ক্রীড়া প্রতিযোগিতা, বার্ষিক সাংস্কৃতিক অনুষ্ঠান এবং মেধাবৃত্তি প্রদানের মাধ্যমে শিক্ষার্থীদের শারীরিক, মানসিক ও প্রাতিষ্ঠানিক বিকাশ নিশ্চিত করা হয়। সুশৃঙ্খল পরিবেশ ও দক্ষ শিক্ষকমণ্ডলী এ বিদ্যালয়ের প্রধান সম্পদ।</p>
+      </div>
+      <div>
+        <div class="mv-card">
+          <h4>🎯 আমাদের লক্ষ্য (Mission)</h4>
+          <p>সুশৃঙ্খল ও নৈতিক পরিবেশে মানসম্মত শিক্ষা প্রদানের মাধ্যমে প্রতিটি শিক্ষার্থীকে আত্মনির্ভরশীল, দক্ষ ও সুনাগরিক হিসেবে গড়ে তোলা।</p>
+        </div>
+        <div class="mv-card">
+          <h4>🌟 আমাদের দর্শন (Vision)</h4>
+          <p>নারীশিক্ষার বিকাশ ঘটিয়ে জ্ঞান ও কর্মদক্ষতায় সমৃদ্ধ একটি আলোকিত প্রজন্ম গড়ে তোলা, যারা দেশ ও সমাজের কল্যাণে অবদান রাখবে।</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Important Information -->
+<section id="info" style="background:rgba(15,76,129,.03)">
+  <div class="container reveal">
+    <h2 class="section-title">গুরুত্বপূর্ণ তথ্য</h2>
+    <p class="section-sub">বিদ্যালয়ের প্রাতিষ্ঠানিক তথ্যাবলি</p>
+    <div class="grid grid-4">
+      <div class="card info-card"><div class="label">EIIN নম্বর</div><div class="value">107577</div></div>
+      <div class="card info-card"><div class="label">MPO কোড</div><div class="value">1106201305</div></div>
+      <div class="card info-card"><div class="label">শিক্ষা বোর্ড</div><div class="value">Comilla</div></div>
+      <div class="card info-card"><div class="label">প্রতিষ্ঠানের ধরন</div><div class="value">বালিকা উচ্চ বিদ্যালয়</div></div>
+      <div class="card info-card"><div class="label">শ্রেণি পরিসর</div><div class="value">৬ - ১০</div></div>
+      <div class="card info-card"><div class="label">শিফট</div><div class="value">সাধারণ ডে-শিফট</div></div>
+      <div class="card info-card"><div class="label">প্রতিষ্ঠাকাল</div><div class="value">১৯৮৫</div></div>
+      <div class="card info-card"><div class="label">অফিস সময়</div><div class="value">৯টা - ৪টা</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Administration -->
+<section id="admin">
+  <div class="container reveal">
+    <h2 class="section-title">প্রশাসন</h2>
+    <p class="section-sub">বিদ্যালয় পরিচালনা পর্ষদ</p>
+    <div class="grid grid-3">
+      <div class="card admin-card">
+        <div class="avatar">👔</div>
+        <h4>মোঃ আজহারুল ইসলাম (মামুন)</h4>
+        <div class="role">প্রধান শিক্ষক</div>
+        <div class="contact-actions">
+          <a href="tel:+8801717856153" class="btn-sm btn-call">📞 কল করুন</a>
+        </div>
+      </div>
+      <div class="card admin-card">
+        <div class="avatar">👔</div>
+        <h4>মোঃ সাহাব উদ্দিন চৌধুরী</h4>
+        <div class="role">সভাপতি</div>
+        <div class="contact-actions">
+          <a href="tel:+8801813381362" class="btn-sm btn-call">📞 কল করুন</a>
+          <a href="https://api.whatsapp.com/send?phone=8801813381362&text=" target="_blank" rel="noopener" class="btn-sm btn-wa">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div class="card admin-card">
+        <div class="avatar">🕘</div>
+        <h4>অফিস সময়সূচি</h4>
+        <div class="role">সকাল ৯টা - বিকাল ৪টা</div>
+        <p>সাপ্তাহিক ছুটি: শুক্রবার ও শনিবার।
+(শুধুমাত্র রবিবার থেকে বৃহস্পতিবার কর্মদিবস)।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Facilities -->
+<section id="facilities" style="background:rgba(15,76,129,.03)">
+  <div class="container reveal">
+    <h2 class="section-title">সুযোগ-সুবিধা</h2>
+    <p class="section-sub">আধুনিক শিক্ষা পরিবেশ</p>
+    <div class="grid grid-4">
+      <div class="card"><div class="icon">🔬</div><h4>বিজ্ঞান শাখা</h4><p>আধুনিক বিজ্ঞান শিক্ষার সুব্যবস্থা।</p></div>
+      <div class="card"><div class="icon">💼</div><h4>ব্যবসায় শিক্ষা</h4><p>ব্যবসায় শিক্ষা শাখায় পাঠদান।</p></div>
+      <div class="card"><div class="icon">📚</div><h4>মানবিক শাখা</h4><p>মানবিক শাখায় মানসম্মত শিক্ষা।</p></div>
+      <div class="card"><div class="icon">💻</div><h4>আইসিটি শিক্ষা</h4><p>তথ্য ও যোগাযোগ প্রযুক্তিতে দক্ষতা।</p></div>
+      <div class="card"><div class="icon">🗣️</div><h4>ইংরেজি ভাষা</h4><p>ইংরেজি ভাষা শিক্ষায় বিশেষ গুরুত্ব।</p></div>
+      <div class="card"><div class="icon">🏆</div><h4>ক্রীড়া প্রতিযোগিতা</h4><p>নিয়মিত ক্রীড়া ও সহশিক্ষা কার্যক্রম।</p></div>
+      <div class="card"><div class="icon">🎭</div><h4>সাংস্কৃতিক অনুষ্ঠান</h4><p>বার্ষিক সাংস্কৃতিক আয়োজন।</p></div>
+      <div class="card"><div class="icon">🎓</div><h4>মেধাবৃত্তি</h4><p>মেধাবী শিক্ষার্থীদের বৃত্তি প্রদান।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Statistics -->
+<section class="stats" id="stats">
+  <div class="container reveal">
+    <h2 class="section-title">এক নজরে বিদ্যালয়</h2>
+    <p class="section-sub" style="color:#fff;opacity:.85">পরিসংখ্যান</p>
+    <div class="grid grid-3">
+      <div class="stat-box"><div class="num" data-count="180">০</div><div class="lbl">শিক্ষার্থী</div></div>
+      <div class="stat-box"><div class="num" data-count="11">০</div><div class="lbl">শিক্ষক</div></div>
+      <div class="stat-box"><div class="num" data-count="4">০</div><div class="lbl">কর্মচারী</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <div class="container reveal">
+    <h2 class="section-title">ছবি গ্যালারি</h2>
+    <p class="section-sub">বিদ্যালয় প্রাঙ্গণের কিছু মুহূর্ত</p>
+    <div class="gallery">
+      <figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSfz8cj6qPLrcAfGeTp1zvD9mzgd7Qgi6CqaxVpYv7AB7vVLBgaWI8lCsYHSUeS9rFtiIp50pxsvR4TjWCsy6UyuFFkerNF5EXZp6kL99Esg7dkNhEj0KPxCHymEjwqbRkmJvy_hOGedsyL33ERqpelHGWtn75HHfkWWkjPtQQZrORWRWshrSSrv3AaYnh/w640-h358/989.webp" alt="বিদ্যালয়ের ছবি ১" loading="lazy"></figure>
+      <figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq5CyFZm4-eMt9czie7gr5Uqom4mZHk45D0FBQAn0od_XPsrIlngPlcwOlNVNTmzJ-qHByLbHLkhDVNAeLAxNCYb9v0Oi4gech8seUJ6i_dkHhB_uHX2ohSo8YjfCDYqM4jhmtSfHZNPZ0Le_wTvBdLuINe59EFGzca5GYwTHYcNe4T-s6luJ3qF7S0z_A/w640-h357/88999.webp" alt="বিদ্যালয়ের ছবি ২" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" style="background:rgba(15,76,129,.03)">
+  <div class="container reveal">
+    <h2 class="section-title">যোগাযোগ</h2>
+    <p class="section-sub">বিদ্যালয়ের সাথে যোগাযোগের মাধ্যমসমূহ</p>
+    <div class="grid grid-2">
+      <div class="card contact-card">
+        <div class="icon">📍</div>
+        <div><div class="label">ঠিকানা</div>
+          <div class="value">বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়, গ্রাম: নুর সোনাপুর, উপজেলা: কবিরহাট, জেলা: নোয়াখালী, পোস্ট কোড: ৩৮০৭</div>
+        </div>
+      </div>
+      <div class="card contact-card">
+        <div class="icon">📱</div>
+        <div><div class="label">অফিস মোবাইল</div>
+          <div class="value"><a href="tel:01309107577">কল করতে এখানে ক্লিক করুন</a></div>
+        </div>
+      </div>
+      <div class="card contact-card">
+        <div class="icon">✉️</div>
+        <div><div class="label">অফিসিয়াল ইমেইল</div>
+          <div class="value"><a href="mailto:bng.kabirhat@gmail.com">bng.kabirhat@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="card contact-card">
+        <div class="icon">🌐</div>
+        <div><div class="label">অফিসিয়াল ওয়েবসাইট</div>
+          <div class="value"><a href="https://bng-kabirhat.edu.bd" target="_blank" rel="noopener">bng-kabirhat.edu.bd</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map -->
+<section id="map">
+  <div class="container reveal">
+    <h2 class="section-title">অবস্থান মানচিত্র</h2>
+    <p class="section-sub">বিদ্যালয়ে পৌঁছাতে দিকনির্দেশনা নিন</p>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3676.7657830871162!2d91.19537577481924!3d22.84815332281549!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3754a78558e8c539%3A0x782f6929db6a0f58!2sBoktarunnesa%20Girls%20High%20School!5e0!3m2!1sen!2sbd!4v1781605203123!5m2!1sen!2sbd" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="বিদ্যালয়ের অবস্থান"></iframe>
+    </div>
+    <div class="center-btn">
+      <a href="https://maps.app.goo.gl/GTgNiwGyYnAiMhdWA" target="_blank" rel="noopener" class="cta-btn">🧭 দিকনির্দেশনা নিন</a>
+    </div>
+  </div>
+</section>
+
+<!-- Social -->
+<section class="social" id="social" style="background:rgba(15,76,129,.03)">
+  <div class="container reveal">
+    <h2 class="section-title">সামাজিক যোগাযোগ</h2>
+    <p class="section-sub">আমাদের সাথে যুক্ত থাকুন</p>
+    <div class="social-btns">
+      <a href="https://www.facebook.com/profile.php?id=100021466821400" target="_blank" rel="noopener" class="social-btn fb">📘 ফেসবুক পেজ</a>
+    </div>
+  </div>
+</section>
+
+<!-- Emergency Notice -->
+<section id="emergency">
+  <div class="container reveal">
+    <div class="emergency">
+      <div class="ico">⚠️</div>
+      <h4>জরুরি নোটিশ</h4>
+      <p>এই পরিচয়পত্রটি বিদ্যালয়ের অফিসিয়াল পরিচয়পত্র। প্রয়োজনে বিদ্যালয় কর্তৃপক্ষের সাথে যোগাযোগ করুন।</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRXfIUQdCNymuOkjZXhdSFZ0-JyyaBMcb0YHwvd2YIJjY_tLCRWG7CbVXq1xP96eW9hVTIAt9zQkcDNtPXicPDbm4G0PlDAThwEZ31el64UyQ9r0GPI23n-nIep0CHBuUnIocajRC0rOVy_4BVaj0vPQOLwKlmXaTo0p-SW8RlxeyEan5mTEoN9-QoqtMI/w200-h200/bnglogo.webp" alt="বিদ্যালয়ের লোগো" loading="lazy">
+    <h3>বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়</h3>
+    <div class="eiin">EIIN: 107577</div>
+    <div class="divider"></div>
+    <p>&copy; <span id="year"></span> বক্তারুন্নেছা বালিকা উচ্চ বিদ্যালয়। সর্বস্বত্ব সংরক্ষিত।</p>
+    <p class="credit">Developed by <a href="https://www.facebook.com/salmanfarshi.nsp" target="_blank" rel="noopener">Salman Farshi</a> · <a href="https://api.whatsapp.com/send?phone=8801766108822&text=" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p class="updated">সর্বশেষ আপডেট: ১৬ জুন, ২০২৬</p>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div id="lightbox" role="dialog" aria-label="ছবি প্রিভিউ">
+  <span class="close" id="lbClose" aria-label="বন্ধ করুন">&times;</span>
+  <img src="" alt="বড় ছবি" id="lbImg">
+</div>
+
+<!-- Back to top -->
+<button id="topBtn" aria-label="উপরে যান">↑</button>
+
+<script>
+// Loader
+window.addEventListener('load',()=>{
+  setTimeout(()=>document.getElementById('loader').classList.add('hide'),600);
+});
+
+// Year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Dark mode
+const themeBtn=document.getElementById('themeBtn');
+const root=document.documentElement;
+if(localStorage.getItem('theme')==='dark'){root.setAttribute('data-theme','dark');themeBtn.textContent='☀️';}
+themeBtn.addEventListener('click',()=>{
+  const dark=root.getAttribute('data-theme')==='dark';
+  if(dark){root.removeAttribute('data-theme');themeBtn.textContent='🌙';localStorage.setItem('theme','light');}
+  else{root.setAttribute('data-theme','dark');themeBtn.textContent='☀️';localStorage.setItem('theme','dark');}
+});
+
+// Mobile menu
+const menuToggle=document.getElementById('menuToggle');
+const navLinks=document.getElementById('navLinks');
+menuToggle.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+// Back to top
+const topBtn=document.getElementById('topBtn');
+window.addEventListener('scroll',()=>{
+  topBtn.classList.toggle('show',window.scrollY>400);
+});
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+// Scroll reveal
+const revealEls=document.querySelectorAll('.reveal');
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('active');io.unobserve(e.target);}});
+},{threshold:.15});
+revealEls.forEach(el=>io.observe(el));
+
+// Animated counters
+const counters=document.querySelectorAll('.num');
+const cObserver=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const el=e.target;
+      const target=+el.dataset.count;
+      let cur=0;
+      const step=Math.max(1,Math.ceil(target/60));
+      const bn=n=>n.toString().replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+      const timer=setInterval(()=>{
+        cur+=step;
+        if(cur>=target){cur=target;clearInterval(timer);}
+        el.textContent=bn(cur)+' জন';
+      },28);
+      cObserver.unobserve(el);
+    }
+  });
+},{threshold:.4});
+counters.forEach(c=>cObserver.observe(c));
+
+// Lightbox
+const lightbox=document.getElementById('lightbox');
+const lbImg=document.getElementById('lbImg');
+document.querySelectorAll('.gallery img').forEach(img=>{
+  img.addEventListener('click',()=>{
+    lbImg.src=img.src;lightbox.classList.add('open');
+  });
+});
+document.getElementById('lbClose').addEventListener('click',()=>lightbox.classList.remove('open'));
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.classList.remove('open');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lightbox.classList.remove('open');});
+</script>
+</body>
+</html>
